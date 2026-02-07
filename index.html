@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>AEE6OY // Y2K Skate Edits</title>
+  <meta name="description" content="Y2K / skate edits in After Effects. Works, services, effect pack, mini game, contact." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Background FX (fixed => no “cut” on scroll) -->
+  <div class="bg fx-glow"></div>
+  <div class="bg fx-scanlines"></div>
+  <div class="bg fx-noise"></div>
+
+  <!-- Top chrome header -->
+  <header class="top-chrome">
+    <div class="top-chrome__left">
+      <div class="logo">
+        <span class="logo__mark">★</span>
+        <span class="logo__text">AEE6OY</span>
+        <span class="logo__sub">Y2K // SKATE // AFTER EFFECTS</span>
+      </div>
+
+      <div class="ticker" aria-label="Ticker">
+        <div class="ticker__track" id="tickerTrack">
+          +++ OPEN FOR COMMISSIONS +++ Y2K SKATE EDITS +++ VHS / GLITCH / CHROME TYPE +++ EFFECT PACK ON BOOSTY +++ TAP GAME INSIDE +++
+        </div>
+      </div>
+    </div>
+
+    <div class="top-chrome__right">
+      <!-- PLACEHOLDER: tiny vibe gifs / badges -->
+      <img class="badge" src="assets/gifs/under-construction.gif" alt="Under construction" onerror="this.style.display='none'">
+      <img class="badge" src="assets/gifs/cd.gif" alt="CD" onerror="this.style.display='none'">
+      <img class="badge" src="assets/gifs/skull.gif" alt="Skull" onerror="this.style.display='none'">
+    </div>
+  </header>
+
+  <main class="page">
+
+    <!-- WINDOW: HOME -->
+    <section class="win" id="home">
+      <div class="win__bar">
+        <div class="win__title">
+          <span class="win__dot win__dot--cyan"></span>
+          <span class="win__dot win__dot--mag"></span>
+          <span class="win__dot win__dot--lime"></span>
+          <span class="win__name">STATUS.exe</span>
+        </div>
+      </div>
+
+      <div class="win__body">
+        <div class="hero">
+          <div class="hero__left">
+            <div class="hero__headline chrome">Y2K SKATE EDITS</div>
+            <div class="mono small">
+              After Effects edits for skaters, artists, and brands.<br/>
+              VHS textures • glitch hits • chrome type • punchy motion.
+            </div>
+
+            <div class="hero__cta">
+              <a class="btn" href="#contact">HIRE ME</a>
+              <a class="btn btn--alt" href="#pack">GET THE PACK</a>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="panel">
+              <div class="panel__title">CURRENT STATUS</div>
+
+              <div class="status-grid">
+                <div class="status-grid__left">
+                  <label class="status-item">
+                    <input type="radio" name="status" value="ONLINE" checked>
+                    <span class="status-item__txt">[ X ] ONLINE</span>
+                  </label>
+
+                  <label class="status-item">
+                    <input type="radio" name="status" value="EDITING">
+                    <span class="status-item__txt">[ &nbsp; ] EDITING</span>
+                  </label>
+
+                  <label class="status-item">
+                    <input type="radio" name="status" value="WORKING">
+                    <span class="status-item__txt">[ &nbsp; ] WORKING</span>
+                  </label>
+
+                  <label class="status-item">
+                    <input type="radio" name="status" value="FILMING">
+                    <span class="status-item__txt">[ &nbsp; ] FILMING</span>
+                  </label>
+
+                  <div class="status-now">
+                    NOW: <span id="statusNow">ONLINE</span>
+                  </div>
+                </div>
+
+                <div class="status-grid__right">
+                  <div class="mini">
+                    <div class="mini__row"><span>VISITORS:</span> <span class="digits" id="visitors">000000</span></div>
+                    <div class="mini__row"><span>BEST VIEWED AT:</span> <span class="tag">800×600</span></div>
+                    <div class="mini__row">
+                      <span>VIBE:</span>
+                      <span class="tag">VHS</span><span class="tag">GLITCH</span><span class="tag">CHROME</span><span class="tag">SKATE</span>
+                    </div>
+                  </div>
+
+                  <div class="stickers">
+                    <!-- PLACEHOLDER: add 16–64px gifs here -->
+                    <img class="sticker" src="assets/gifs/ie.gif" alt="IE" onerror="this.style.display='none'">
+                    <img class="sticker" src="assets/gifs/notepad.gif" alt="Notepad" onerror="this.style.display='none'">
+                    <img class="sticker" src="assets/gifs/alert.gif" alt="Alert" onerror="this.style.display='none'">
+                    <img class="sticker" src="assets/gifs/flame.gif" alt="Flame" onerror="this.style.display='none'">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__right">
+            <div class="media-frame">
+              <video class="media" src="assets/videos/showreel.mp4" autoplay muted loop playsinline
+                poster="assets/posters/showreel.jpg"
+                onerror="this.outerHTML='<div class=&quot;placeholder&quot;>ADD assets/videos/showreel.mp4</div>'">
+              </video>
+            </div>
+
+            <div class="tiny mono">
+              Replace: <code>assets/videos/showreel.mp4</code> (15–25s loop works best)
+            </div>
+
+            <div class="quick-links">
+              <a class="pill-link" href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a>
+              <a class="pill-link" href="https://tiktok.com/" target="_blank" rel="noreferrer">TikTok ↗</a>
+              <a class="pill-link" href="#contact">Email / Telegram</a>
+            </div>
+
+            <!-- PLACEHOLDER: small vibe gif under hero -->
+            <img class="vibe-gif" src="assets/gifs/vhs.gif" alt="vibe gif" onerror="this.style.display='none'">
+          </div>
+        </div>
+      </div>
+
+      <div class="win__statusbar">
+        <span>READY</span>
+        <span class="statusbar__right">
+          <span class="pill">AE</span>
+          <span class="pill pill--mag">Y2K</span>
+          <span class="pill pill--lime">SKATE</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- WINDOW: WORKS (LOCAL VIDEO FILES, 4:3) -->
+    <section class="win" id="works">
+      <div class="win__bar">
+        <div class="win__title">
+          <span class="win__dot win__dot--cyan"></span>
+          <span class="win__dot win__dot--mag"></span>
+          <span class="win__dot win__dot--lime"></span>
+          <span class="win__name">WORKS.mp4</span>
+        </div>
+      </div>
+
+      <div class="win__body">
+        <div class="section-head">
+          <div class="chrome">WORKS</div>
+          <div class="mono small">
+            Local video files. 4:3 exports (1920×1440) look perfect here.
+          </div>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card">
+            <div class="work-card__media ratio-4x3">
+              <video class="media media--contain" autoplay muted loop playsinline
+                src="assets/videos/work_01.mp4"
+                poster="assets/posters/work_01.jpg"
+                onerror="this.outerHTML='<div class=&quot;placeholder&quot;>ADD assets/videos/work_01.mp4</div>'">
+              </video>
+            </div>
+            <div class="work-card__meta">
+              <div class="work-card__title">Y2K Skate Edit #01</div>
+              <div class="work-card__tags">
+                <span class="tag">Reel</span><span class="tag">VHS</span><span class="tag">Punch</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-card__media ratio-4x3">
+              <video class="media media--contain" autoplay muted loop playsinline
+                src="assets/videos/work_02.mp4"
+                poster="assets/posters/work_02.jpg"
+                onerror="this.outerHTML='<div class=&quot;placeholder&quot;>ADD assets/videos/work_02.mp4</div>'">
+              </video>
+            </div>
+            <div class="work-card__meta">
+              <div class="work-card__title">Y2K Skate Edit #02</div>
+              <div class="work-card__tags">
+                <span class="tag">Glitch</span><span class="tag">Chrome</span><span class="tag">TikTok</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-card__media ratio-4x3">
+              <video class="media media--contain" autoplay muted loop playsinline
+                src="assets/videos/work_03.mp4"
+                poster="assets/posters/work_03.jpg"
+                onerror="this.outerHTML='<div class=&quot;placeholder&quot;>ADD assets/videos/work_03.mp4</div>'">
+              </video>
+            </div>
+            <div class="work-card__meta">
+              <div class="work-card__title">Y2K Skate Edit #03</div>
+              <div class="work-card__tags">
+                <span class="tag">CRT</span><span class="tag">RGB Split</span><span class="tag">Promo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-card__media ratio-4x3">
+              <video class="media media--contain" autoplay muted loop playsinline
+                src="assets/videos/work_04.mp4"
+                poster="assets/posters/work_04.jpg"
+                onerror="this.outerHTML='<div class=&quot;placeholder&quot;>ADD assets/videos/work_04.mp4</div>'">
+              </video>
+            </div>
+            <div class="work-card__meta">
+              <div class="work-card__title">Y2K Skate Edit #04</div>
+              <div class="work-card__tags">
+                <span class="tag">Street</span><span class="tag">Grain</span><span class="tag">Stutter</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="hintline small">
+          Want “full frame”? Change <code>media--contain</code> → <code>media--cover</code>.
+        </div>
+      </div>
+
+      <div class="win__statusbar">
+        <span>WORKS LOADED</span>
+        <span class="statusbar__right">
+          <span class="pill">4:3</span>
+          <span class="pill pill--mag">CLEAN</span>
+          <span class="pill pill--lime">FAST</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- WINDOW: SERVICES -->
+    <section class="win" id="services">
+      <div class="win__bar">
+        <div class="win__title">
+          <span class="win__dot win__dot--cyan"></span>
+          <span class="win__dot win__dot--mag"></span>
+          <span class="win__dot win__dot--lime"></span>
+          <span class="win__name">SERVICES.txt</span>
+        </div>
+      </div>
+
+      <div class="win__body">
+        <div class="section-head">
+          <div class="chrome">SERVICES</div>
+          <div class="mono small">Simple packages. Fast turnaround.</div>
+        </div>
+
+        <div class="svc-table">
+          <div class="svc-row svc-head">
+            <div>SERVICE</div><div>FROM</div><div>DETAILS</div>
+          </div>
+          <div class="svc-row">
+            <div>Short edit</div>
+            <div>€30</div>
+            <div>10–15s, punchy motion + basic Y2K look</div>
+          </div>
+          <div class="svc-row">
+            <div>Reel / TikTok promo</div>
+            <div>€60</div>
+            <div>15–30s, edit to beat, chrome type, glitch hits</div>
+          </div>
+          <div class="svc-row">
+            <div>Visualizer / brand clip</div>
+            <div>€120</div>
+            <div>30–60s, heavier motion graphics & style</div>
+          </div>
+        </div>
+
+        <div class="note">
+          <strong>Included:</strong> 1–2 revisions. Rush option available.
+          <img class="note__gif" src="assets/gifs/alert.gif" alt="alert" onerror="this.style.display='none'">
+        </div>
+      </div>
+
+      <div class="win__statusbar">
+        <span>PRICING LOADED</span>
+        <span class="statusbar__right">
+          <span class="pill">REELS</span>
+          <span class="pill pill--mag">ARTISTS</span>
+          <span class="pill pill--lime">BRANDS</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- WINDOW: EFFECT PACK -->
+    <section class="win" id="pack">
+      <div class="win__bar">
+        <div class="win__title">
+          <span class="win__dot win__dot--cyan"></span>
+          <span class="win__dot win__dot--mag"></span>
+          <span class="win__dot win__dot--lime"></span>
+          <span class="win__name">Y2K_SKATE_PACK.zip</span>
+        </div>
+      </div>
+
+      <div class="win__body pack">
+        <div class="pack__left">
+          <div class="chrome">Y2K SKATE PACK v1.0</div>
+          <div class="mono small">Overlays + one-click looks for your edits.</div>
+
+          <ul class="bullets">
+            <li>VHS / CRT overlays</li>
+            <li>Grain / dust / scratches</li>
+            <li>Glitch hits + RGB split</li>
+            <li>Quick “skate energy” looks</li>
+          </ul>
+
+          <div class="pack__cta">
+            <a class="btn" href="https://boosty.to/" target="_blank" rel="noreferrer">BUY ON BOOSTY</a>
+            <button class="btn btn--alt" type="button" data-copy="https://boosty.to/">COPY LINK</button>
+          </div>
+
+          <div class="tiny">
+            AE 2022+ recommended • Commercial use ✅ • No reselling ❌
+          </div>
+        </div>
+
+        <div class="pack__right">
+          <div class="preview-frame">
+            <img src="assets/gifs/pack-preview.gif" alt="pack preview" onerror="this.outerHTML='<div class=&quot;placeholder&quot;>ADD PACK PREVIEW GIF HERE</div>'">
+          </div>
+          <div class="tiny mono">15–25s vertical preview sells best.</div>
+        </div>
+      </div>
+
+      <div class="win__statusbar">
+        <span>DOWNLOAD READY</span>
+        <span class="statusbar__right">
+          <span class="pill">ZIP</span>
+          <span class="pill pill--mag">BOOSTY</span>
+          <span class="pill pill--lime">EASY</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- WINDOW: MINI GAME -->
+    <section class="win" id="game">
+      <div class="win__bar">
+        <div class="win__title">
+          <span class="win__dot win__dot--cyan"></span>
+          <span class="win__dot win__dot--mag"></span>
+          <span class="win__dot win__dot--lime"></span>
+          <span class="win__name">SKATER_TAP.exe</span>
+        </div>
+      </div>
+
+      <div class="win__body">
+        <div class="section-head">
+          <div class="chrome">MINI GAME</div>
+          <div class="mono small">
+            Tap = jump • Double tap (in air) = kickflip • Hold (in air) = 360 spin
+          </div>
+        </div>
+
+        <div class="game-wrap">
+          <canvas id="gameCanvas" width="720" height="420" aria-label="Skater tap game"></canvas>
+
+          <div class="game-ui">
+            <div class="game-ui__row">
+              <span class="pill">Controls</span>
+              <span class="mono small">TAP/CLICK = JUMP • R = restart</span>
+            </div>
+
+            <div class="game-ui__row">
+              <span class="pill pill--mag">Score</span>
+              <span class="digits" id="gameScore">0000</span>
+            </div>
+
+            <div class="game-ui__row">
+              <span class="pill pill--lime">High</span>
+              <span class="digits" id="gameHigh">0000</span>
+            </div>
+
+            <div class="game-ui__row">
+              <span class="pill">Tip</span>
+              <span class="mono small">Do tricks in air for bonus points.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <img class="vibe-gif" src="assets/gifs/game.gif" alt="game gif" onerror="this.style.display='none'">
+      </div>
+
+      <div class="win__statusbar">
+        <span>INSERT COIN: FREE</span>
+        <span class="statusbar__right">
+          <span class="pill">TAP</span>
+          <span class="pill pill--mag">SKATE</span>
+          <span class="pill pill--lime">TRICKS</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- WINDOW: CONTACT -->
+    <section class="win" id="contact">
+      <div class="win__bar">
+        <div class="win__title">
+          <span class="win__dot win__dot--cyan"></span>
+          <span class="win__dot win__dot--mag"></span>
+          <span class="win__dot win__dot--lime"></span>
+          <span class="win__name">CONTACT.mail</span>
+        </div>
+      </div>
+
+      <div class="win__body">
+        <div class="contact-grid">
+          <div>
+            <div class="chrome">LET’S MAKE SOMETHING LOUD</div>
+            <p class="mono small">Send footage + refs + deadline. I’ll reply with options & pricing.</p>
+
+            <div class="contact-actions">
+              <a class="btn" href="https://instagram.com/" target="_blank" rel="noreferrer">DM INSTAGRAM</a>
+              <a class="btn btn--alt" href="https://t.me/" target="_blank" rel="noreferrer">TELEGRAM</a>
+            </div>
+
+            <div class="copyline">
+              <span>Email:</span>
+              <button class="copy" type="button" data-copy="youremail@example.com">youremail@example.com</button>
+            </div>
+
+            <div class="copyline">
+              <span>Brief template:</span>
+              <button class="copy" type="button" id="copyBrief">COPY</button>
+            </div>
+
+            <div class="divider"></div>
+            <img class="contact-gif" src="assets/gifs/mail.gif" alt="mail gif" onerror="this.style.display='none'">
+          </div>
+
+          <form class="form" id="contactForm">
+            <label>
+              NAME:
+              <input name="name" type="text" autocomplete="name" placeholder="Your name" />
+            </label>
+
+            <label>
+              EMAIL:
+              <input name="email" type="email" autocomplete="email" placeholder="you@email.com" />
+            </label>
+
+            <label>
+              MESSAGE:
+              <textarea name="msg" rows="6" placeholder="What do you need? duration / refs / deadline / budget"></textarea>
+            </label>
+
+            <div class="form__row">
+              <button class="btn" type="submit">SEND (MAILTO)</button>
+              <button class="btn btn--alt" type="reset">RESET</button>
+            </div>
+
+            <div class="tiny mono">This form uses your email client (mailto). Later we can add real sending.</div>
+          </form>
+        </div>
+
+        <footer class="footer">
+          © <span id="year"></span> AEE6OY • BEST VIEWED AT 800×600 • MADE WITH CHROME AND NO SHAME
+        </footer>
+      </div>
+
+      <div class="win__statusbar">
+        <span>INBOX: 0</span>
+        <span class="statusbar__right">
+          <span class="pill">DM</span>
+          <span class="pill pill--mag">EMAIL</span>
+          <span class="pill pill--lime">FAST</span>
+        </span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Taskbar -->
+  <footer class="taskbar" aria-label="Taskbar">
+    <button class="start" type="button" id="startBtn" aria-expanded="false">Start</button>
+
+    <div class="taskbar__apps" aria-label="Apps">
+      <button class="task" type="button" data-scroll="#home">STATUS.exe</button>
+      <button class="task" type="button" data-scroll="#works">WORKS.mp4</button>
+      <button class="task" type="button" data-scroll="#services">SERVICES.txt</button>
+      <button class="task" type="button" data-scroll="#pack">PACK.zip</button>
+      <button class="task" type="button" data-scroll="#game">GAME.exe</button>
+      <button class="task" type="button" data-scroll="#contact">CONTACT.mail</button>
+    </div>
+
+    <div class="taskbar__right">
+      <span class="tray">
+        <span class="tray__dot"></span>
+        <span id="clock">00:00</span>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Start menu (Windows vibe) -->
+  <div class="startmenu" id="startMenu" aria-hidden="true">
+    <div class="startmenu__head">
+      <span class="startmenu__title">Start Menu</span>
+      <span class="startmenu__sub">AEE6OY OS</span>
+    </div>
+
+    <div class="startmenu__grid">
+      <button class="sm-item" type="button" data-scroll="#works">Open WORKS.mp4</button>
+      <button class="sm-item" type="button" data-scroll="#pack">Open PACK.zip</button>
+      <button class="sm-item" type="button" data-scroll="#game">Play GAME.exe</button>
+      <button class="sm-item" type="button" data-scroll="#contact">Open CONTACT.mail</button>
+      <button class="sm-item" type="button" data-copy="youremail@example.com">Copy Email</button>
+      <button class="sm-item" type="button" id="smWipeBoot">Reset Boot Screen</button>
+    </div>
+
+    <div class="startmenu__foot mono small">
+      Tip: tap outside to close.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
